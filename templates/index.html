@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Skill Hub</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<header>
+    <h1>Student Skill Hub</h1>
+
+    <nav>
+        <a href="/">Home</a>
+        <a href="/courses">Courses</a>
+        <a href="/events">Events</a>
+        <a href="/gallery">Gallery</a>
+        <a href="/contact">Contact</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <h2 id="changingText">Learn New Skills</h2>
+    <p>Build your future with us.</p>
+</section>
+
+<section>
+    <h2>Featured Courses</h2>
+
+    <div class="card-container">
+        <div class="card">HTML</div>
+        <div class="card">CSS</div>
+        <div class="card">JavaScript</div>
+        <div class="card">Python</div>
+    </div>
+</section>
+
+<!-- AI Chatbot -->
+<div class="chatbot">
+
+    <h3>AI Assistant</h3>
+
+    <input
+        type="text"
+        id="userMessage"
+        placeholder="Ask anything..."
+    >
+
+    <button onclick="sendMessage()">
+        Send
+    </button>
+
+    <p id="botReply"></p>
+
+</div>
+
+<footer>
+    <p>© 2026 Student Skill Hub</p>
+</footer>
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+</html>

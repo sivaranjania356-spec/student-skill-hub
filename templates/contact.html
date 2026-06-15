@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Contact</title>
+    <link rel="stylesheet" href="../static/style.css">
+</head>
+<body>
+
+<header>
+    <h1>Student Skill Hub</h1>
+    <nav>
+        <a href="/index">Home</a>
+        <a href="/courses">Courses</a>
+        <a href="/events">Events</a>
+        <a href="/gallery">Gallery</a>
+        <a href="/contact">Contact</a>
+    </nav>
+</header>
+
+<h2>Contact Us</h2>
+
+<form action="/submit_contact" method="POST">
+
+    <input type="text"
+           name="name"
+           placeholder="Name"
+           required>
+
+    <br><br>
+
+    <input type="email"
+           name="email"
+           placeholder="Email"
+           required>
+
+    <br><br>
+
+    <textarea name="message"
+              placeholder="Message"
+              required></textarea>
+
+    <br><br>
+
+    <button type="submit">Send</button>
+
+</form>
+
+<footer>
+    <p>© 2026 Student Skill Hub</p>
+</footer>
+
+<script src="../static/script.js"></script>
+</body>
+</html>
